@@ -122,6 +122,7 @@ The busiest category — each implements EmDash's `email:deliver` / `email:provi
 
 - [emdash-social-sharing](https://github.com/masonjames/emdash-social-sharing) — Privacy-light social sharing controls for content and themes. [`npm`](https://www.npmjs.com/package/emdash-social-sharing)
 - [social-share](https://github.com/drateberry/emdash-plugin-social-share) — Auto-post published posts to Bluesky, Mastodon, and X. [`npm`](https://www.npmjs.com/package/@drateberry/emdash-plugin-social-share)
+- [emdash-plugin-bluesky](https://github.com/david-macias/emdash-plugin-bluesky) — Show a live Bluesky feed or a single Bluesky post on an EmDash site. Native plugin, no API key. [`npm`](https://www.npmjs.com/package/emdash-plugin-bluesky)
 - [@plugdash/heartpost](https://github.com/plugdash/plugdash) — Like button — readers heart your content. [`npm`](https://www.npmjs.com/package/@plugdash/heartpost)
 - [@plugdash/sharepost](https://github.com/plugdash/plugdash) — Share buttons (Twitter/X, LinkedIn, WhatsApp, Bluesky, email) with no heavy JS. [`npm`](https://www.npmjs.com/package/@plugdash/sharepost)
 - [@plugdash/engage](https://github.com/plugdash/plugdash) — Heart + share + copy engagement bundle. [`npm`](https://www.npmjs.com/package/@plugdash/engage)
