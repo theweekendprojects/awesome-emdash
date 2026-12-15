@@ -183,6 +183,7 @@ The busiest category — each implements EmDash's `email:deliver` / `email:provi
 - [@plugdash/shortlink](https://github.com/plugdash/plugdash) — Short URLs created on publish. [`npm`](https://www.npmjs.com/package/@plugdash/shortlink)
 - [@plugdash/tocgen](https://github.com/plugdash/plugdash) — Auto-generated table of contents. [`npm`](https://www.npmjs.com/package/@plugdash/tocgen)
 - [@plugdash/readtime](https://github.com/plugdash/plugdash) — Estimated reading time + word count. [`npm`](https://www.npmjs.com/package/@plugdash/readtime)
+- [emdash-plugin-reading-progress-bar](https://github.com/david-macias/emdash-plugin-reading-progress-bar) — Reading progress bar that measures the article, not the whole page. Floating edge bar, corner pills, or full-width; no tracking. Native plugin. [`npm`](https://www.npmjs.com/package/emdash-plugin-reading-progress-bar)
 - [404-viewer](https://github.com/devondragon/emdash-plugins) — Admin viewer for the built-in 404 log table. [`npm`](https://www.npmjs.com/package/@devondragon/emdash-plugin-404-viewer)
 - [emdash-plugin-slack](https://www.npmjs.com/package/emdash-plugin-slack) — Slack notifications when content is published. [`npm`](https://www.npmjs.com/package/emdash-plugin-slack)
 
