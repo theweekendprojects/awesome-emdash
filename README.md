@@ -264,6 +264,7 @@ The busiest category — each implements EmDash's `email:deliver` / `email:provi
 - [EmDash CMS Everything](https://emdashcmseverything.com) — Comprehensive EmDash CMS guide covering what's real today, what's early, and resources for evaluators, migrators, and builders.
 - [EmDash docs](https://docs.emdashcms.com) — Official documentation.
 - [Building an EmDash plugin](https://docs.emdashcms.com) — See the docs' plugin guide for hooks, storage, admin UI, API routes, and Portable Text block types.
+- [Is EmDash production ready?](https://astronin.com/guides/emdash-production-readiness/) — Status check of EmDash 1.8.0 by type of site, with the changes in each release since 1.0.
 - [jdevalk/skills](https://github.com/jdevalk/skills) — Agent skills for EmDash plugin CI/CD, SEO, and content quality — includes emdash-github-actions for automated npm publishing, SEO audits, and readability checks. [`GitHub`](https://github.com/jdevalk/skills)
 - [EmDash Directory](https://emdash.directory) — Plugin directory and search.
 - [Hyphio](https://hyphio.com) — Managed EmDash hosting on Cloudflare with a dashboard for domains, backups and plugins. Paid after a 7-day free trial.
